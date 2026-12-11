@@ -33,7 +33,7 @@ Out:
 ## Modules
 
 1. Feedback log (S1): `modules/01-feedback-log.md`. Mines my corrections from session records, plus `rate` for good examples.
-2. Weekly review (S2): plan written when S1 is done
+2. Weekly review (S2): `modules/02-weekly-review.md`. Checks each mined entry by hand, groups real ones into walls, picks one change and one deletion a week. Claude Code reminds me when it's overdue.
 3. Cost and risk log (S3): later
 4. Practice tests, the "enemies" (S4): later
 5. Scoreboard (S5): later
