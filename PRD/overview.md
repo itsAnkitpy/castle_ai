@@ -59,16 +59,19 @@ Step 4, the practice tests:
 7. A mistake seen once stays quiet, a second time it shows up, and a third time it becomes a suggested test I approve.
 8. If an AI checks answers, it should be a different model that can only read, assumes "fail" until it finds proof, and shows that proof.
 9. Don't call a change better with fewer than 3 tests to compare.
+10. After a rule change, ask the questions that got bad answers again, and compare the new answers with the old ones. Ask each one a few times, because the answers change from run to run. This shows within a day whether the change helped.
 
 Steps 5 and 6, the scoreboard and the castle screen:
 
-10. Keep all the screen's wording in one file, so the screen and the terminal always say the same thing.
-11. Once the screen has buttons, lock it: only my Mac can open it, it needs a one-time key, and Claude can't press its buttons. Show answers as plain text only.
-12. Numbers never replace reading real answers.
+11. Keep all the screen's wording in one file, so the screen and the terminal always say the same thing.
+12. Once the screen has buttons, lock it: only my Mac can open it, it needs a one-time key, and Claude can't press its buttons. Show answers as plain text only.
+13. Numbers never replace reading real answers.
+14. Mark each weekly change "not proven yet" until asking the old questions again shows it helped.
 
 All steps:
 
-13. Keep one list of every rule, noting whether it ever fired wrongly, and mark each one keep, loosen or drop. That list is what I pick from for "What will you delete?" each week.
+15. Keep one list of every rule, noting whether it ever fired wrongly, and mark each one keep, loosen or drop. That list is what I pick from for "What will you delete?" each week.
+16. Castle only suggests. It never stops my work. One Engine's rules stopped honest work every time they went wrong, and never caught anything harmful.
 
 ## Later: other people
 
