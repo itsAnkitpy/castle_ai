@@ -28,7 +28,7 @@ Supporting change: session records are kept 90 days instead of 30 (`cleanupPerio
    - `node --test`, using test records copied from the real record shape.
    - A precision check after the first run: read 20 mined entries, and at least 14 must be real corrections of the answer before them.
 7. **Decoration test,** two weeks after go-live:
-   - `rate` used fewer than 10 times while mining keeps producing → delete `rate` and its hook.
+   - `rate` stays whatever its count (decided 2026-12-12). It is the only way good answers get saved.
    - Mining finds fewer than 10 new entries → the phrase list is too narrow, so widen it before S2.
 
 ## Research
@@ -99,7 +99,7 @@ Skipped:
 ## Alternate choices
 
 - **Rating only (O8)** → rejected. It starts at zero and ignores the corrections I already make every day.
-- **Mining only (O9)** → not yet. It can't find good examples. The decoration test decides whether `rate` stays.
+- **Mining only (O9)** → rejected 2026-12-12. It can't find good examples, so `rate` stays.
 - **Detecting corrections live inside the hook** → rejected. Weekly mining sees the same data while records are kept 90 days, and it's one less step on every message.
 - **Tracking where mining stopped** → rejected. Skipping by id is simpler, and a full run takes about 5 seconds.
 - **A `/rate` skill where Claude writes the log** → rejected. It costs a turn, is only as reliable as Claude, and invites apologies.

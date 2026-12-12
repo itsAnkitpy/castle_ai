@@ -18,7 +18,7 @@ Out:
 ## Constraints
 
 - Every module follows the building rules in `AGENTS.md`: first principles, research gate, decoration test.
-- Logs live in `logs/`, which git ignores. They hold real answers and client code and never leave this machine.
+- Logs live in `logs/`. `feedback.jsonl` holds real answers and client code, so git ignores it and it never leaves this machine. `review.jsonl` holds only my labels and notes, so it's committed and pushed to a private GitHub repo as its backup (2026-12-12).
 - No new dependencies. Scripts are Node (v24, already installed) using only its built-in modules.
 - KISS. A step does not start until the one before meets its "done when".
 
@@ -31,6 +31,7 @@ Out:
 - Weekly-review notes must name the wall (rule group) each fail belongs to. The walls on the scoreboard are built from those names.
 - The screens follow the "Tabletop" design (2026-12-11): `~/projects/castle-tabletop-handoff`, with its screens, avatars and build notes. It replaces the earlier mockups linked above.
 - The screens are built in Node, not Laravel as the design's build notes suggest (2026-12-11). Castle's code that reads the logs is already Node, so the screens reuse it and nothing new is installed. First a page Castle writes, an HTML file I open. Node's built-in web server comes only once a screen needs buttons.
+- `rate` stays after the 25 Dec check, whatever its count (2026-12-12). It is the only way good answers get saved, and S4 needs them to check an AI grader.
 
 ## Modules
 

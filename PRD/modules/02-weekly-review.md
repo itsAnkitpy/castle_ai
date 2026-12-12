@@ -69,7 +69,7 @@ Against this plan: Hamel's numbers come from products with many users. At about 
    - Each answer is saved the moment I give it.
    - After the last entry, it prints the summary and asks the two questions. Skipped entries show again next time. Then it saves a `week` line, even if both answers are blank, because that line tells the reminder the review is done.
    - On `q`, no `week` line is saved, so the reminder keeps showing.
-3. **The review log, `logs/review.jsonl`.** Git-ignored like the feedback log. One line per answer:
+3. **The review log, `logs/review.jsonl`.** Unlike the feedback log, it holds no client code, so git tracks it and the private GitHub repo is its backup. Commit it after each review. One line per answer:
    ```json
    {"kind":"label","id":"<feedback entry id>","at":"<iso time>","real":true,"wall":"plain language"}
    {"kind":"week","at":"<iso time>","change":"<what I'll change, or empty>","delete":"<what I'll delete, or empty>"}
