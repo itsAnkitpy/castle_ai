@@ -2,7 +2,7 @@
 
 ## Goal
 
-A private, game-like system for watching and improving the AI agents I work with. The harness is the castle, agents are knights, good practices are allies, bad practices and attacks are enemies. Built in six steps, each feeding the next. Design mockups (sample data): https://claude.ai/artifact/FCWbXSL3L1bvs7vBwC2dpc
+A private, game-like system for watching and improving the AI agents I work with. The harness is the castle, agents are knights, good practices are allies, bad practices and attacks are enemies. Built in six steps, each feeding the next. Earlier design mockups (sample data): https://claude.ai/artifact/FCWbXSL3L1bvs7vBwC2dpc. The chosen design is under "Decisions already made".
 
 ## Scope
 
@@ -29,6 +29,8 @@ Out:
 - Ratings are logged silently. Claude never sees them, so it can't patch one answer and apologize. Fixes happen in the weekly review.
 - Only the main session gets a level, because it is the only agent whose answers I rate. Helper agents show runs and cost until tests can grade them.
 - Weekly-review notes must name the wall (rule group) each fail belongs to. The walls on the scoreboard are built from those names.
+- The screens follow the "Tabletop" design (2026-12-11): `~/projects/castle-tabletop-handoff`, with its screens, avatars and build notes. It replaces the earlier mockups linked above.
+- The screens are built in Node, not Laravel as the design's build notes suggest (2026-12-11). Castle's code that reads the logs is already Node, so the screens reuse it and nothing new is installed. First a page Castle writes, an HTML file I open. Node's built-in web server comes only once a screen needs buttons.
 
 ## Modules
 
@@ -38,6 +40,40 @@ Out:
 4. Practice tests, the "enemies" (S4): later
 5. Scoreboard (S5): later
 6. Castle game (S6): later
+
+## Ideas to borrow from One Engine (2026-12-11)
+
+From `~/projects/one-engine-main`, a much bigger tool that runs a team's software building with Claude. Each step's plan picks these up when it starts. Items 1, 2 and 4 were checked against my own session records.
+
+Step 3, the cost and risk log:
+1. Count each Claude reply once. Claude Code saves each reply on about 2 lines, so adding up every line makes the cost look 2.6 times higher than it is.
+2. Include what helper agents cost. Their records are kept in separate files.
+3. Show cost as what the same use would cost if paid per use, with the date the prices were checked.
+4. See which skills get used, from records Claude Code already keeps. A skill nobody uses becomes a candidate to remove.
+5. Only raise an alarm for clearly risky actions: pushing to main, deleting files, or changing the database.
+
+Step 4, the practice tests:
+
+6. Make tests from my real past complaints. The 31 from the first review are the first set.
+7. A mistake seen once stays quiet, a second time it shows up, and a third time it becomes a suggested test I approve.
+8. If an AI checks answers, it should be a different model that can only read, assumes "fail" until it finds proof, and shows that proof.
+9. Don't call a change better with fewer than 3 tests to compare.
+
+Steps 5 and 6, the scoreboard and the castle screen:
+
+10. Keep all the screen's wording in one file, so the screen and the terminal always say the same thing.
+11. Once the screen has buttons, lock it: only my Mac can open it, it needs a one-time key, and Claude can't press its buttons. Show answers as plain text only.
+12. Numbers never replace reading real answers.
+
+All steps:
+
+13. Keep one list of every rule, noting whether it ever fired wrongly, and mark each one keep, loosen or drop. That list is what I pick from for "What will you delete?" each week.
+
+## Later: other people
+
+- Each person gets their own Castle on their own computer. Their chats and notes stay with them.
+- The company can share what worked, such as a test or a rule fix that cut complaints. Each person chooses whether to add it. Nobody's chats are ever shared.
+- This starts only after step 6 is done and Castle has worked for me.
 
 ## Open questions
 
